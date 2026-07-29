@@ -1,12 +1,8 @@
-"use client";
 import Image from "next/image";
 
 
 export default function Home() {
 
-  function cvAlert() {
-    alert("coming soon")
-  }
 
   return (
 <>
@@ -22,10 +18,18 @@ export default function Home() {
           <p>
             I'm passionate to learn and build the modern websites, web apps and mobile apps.
           </p>
-          <button onClick={() => cvAlert()} className="px-3 py-1.5 bg-green-500 hover:bg-green-600 text-white rounded-2xl mt-5">Download Resume</button>
+          <h2 className="font-semibold text-xl">My Learning Roadmap</h2>
+          <ul className="list-inside list-disc">
+            <li className="list-item" >Python</li>
+            <li className="list-item" >FastAPI</li>
+            <li className="list-item" >SQLModel</li>
+            <li className="list-item" >Reactjs</li>
+            <li className="list-item" >Nextjs</li>
+            <li className="list-item" >Tailwindcss</li>
+          </ul>
         </div>
         <div >
-          <Image src="/taha.jpeg" width={500} className="rounded-2xl drop-shadow-2xl" height={500} alt="this is taha" />
+          <Image src="/taha.jpeg" width={500} loading="eager" className="rounded-2xl drop-shadow-2xl" height={500} alt="this is taha" />
         </div>
       </div>
     </div>
